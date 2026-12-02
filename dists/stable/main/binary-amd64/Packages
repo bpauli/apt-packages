@@ -304,3 +304,25 @@ Description: Install, update and start the Zwift game files on Linux with Wine
  files from the Zwift CDN with length and CRC-32 checks, and starts ZwiftApp.exe
  with Wine.
 
+Package: zwift-bootstrap
+Architecture: amd64
+Version: 0.7.0-1
+Priority: optional
+Section: games
+Maintainer: Burkhard Pauli <burkhard@pauli.tech>
+Installed-Size: 16215
+Depends: libc6 (>= 2.34), libc6 (>= 2.35), libcap2-bin, libdbus-1-3 (>= 1.9.14), libglib2.0-0 (>= 2.12.0), libgtk-3-0 (>= 3.0.0), libwebkit2gtk-4.1-0 (>= 2.15.4)
+Recommends: gstreamer1.0-plugins-bad, gstreamer1.0-libav
+Suggests: wine, libnotify-bin
+Filename: pool/main/z/zwift-bootstrap/zwift-bootstrap_0.7.0-1_amd64.deb
+Size: 4579684
+MD5sum: a3a887032230d878670f3f4ed147861c
+SHA1: 8ab94f8508ff98b2c2aa9d019ea5d8e43918e00e
+SHA256: 586f8add6927bfbb1cbf84ab089d882ce770bd2b9a6f9893efa27a7ca719ee34
+SHA512: d516779fa8e5f9fd1641f9b53c67632e7dce9a279538b97f42d3d738ed8d13911e381a6292a8394f6bcad6d1d5e33ee5f0e3e5b0ed468b7f16c7eaad40b2eb94
+Homepage: https://github.com/bpauli/zwift-bootstrap
+Description: Install, update and start the Zwift game files on Linux with Wine
+ Unofficial native Linux launcher for Zwift. Installs and updates the Zwift game
+ files from the Zwift CDN with length and CRC-32 checks, and starts ZwiftApp.exe
+ with Wine.
+
