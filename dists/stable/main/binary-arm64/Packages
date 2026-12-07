@@ -94,3 +94,19 @@ SHA512: c147598d716df4931ece583e26d40fae45908dbe0e54ea85e463c3dc8ecfdb647edfff20
 Homepage: https://github.com/bpauli/gccli
 Description: Command-line interface for Garmin Connect
 
+Package: gccli
+Architecture: arm64
+Version: 3.4.0
+Priority: optional
+Section: utils
+Maintainer: Burkhard Pauli <burkhard@pauli.tech>
+Installed-Size: 11912
+Filename: pool/main/g/gccli/gccli_3.4.0_arm64.deb
+Size: 4505556
+MD5sum: bb8ab2c18f84ab2561f7a8308447ce92
+SHA1: 29d4b04a1e0cba3cbbecb80e7f7412b6dfc95864
+SHA256: 6d70aa1cb3f6900ddd0e757c32e7fb086c67bec76f432e1bb1c43a898c59b29c
+SHA512: 5487441cde0d0f5e8915c6eacc2e671a214e1490e5327d613ff1f1a8ff7718ec6754d1083ee6a57aa4f3ddb43d3e9cc2f3a0402d6ffb4ba3ca17d38d02205f81
+Homepage: https://github.com/bpauli/gccli
+Description: Command-line interface for Garmin Connect
+
